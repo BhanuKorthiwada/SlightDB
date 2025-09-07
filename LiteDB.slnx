@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="LiteDB.Benchmarks/LiteDB.Benchmarks.csproj" />
+  <Project Path="LiteDB.Shell/LiteDB.Shell.csproj" />
+  <Project Path="LiteDB.Stress/LiteDB.Stress.csproj" />
+  <Project Path="LiteDB.Tests/LiteDB.Tests.csproj" />
+  <Project Path="LiteDB/LiteDB.csproj" />
+  <Properties Name="Performance">
+    <Property Name="HasPerformanceSessions" Value="true" />
+  </Properties>
+</Solution>
